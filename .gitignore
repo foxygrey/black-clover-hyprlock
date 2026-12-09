@@ -1,0 +1,8 @@
+*.bak
+*.backup*
+*.log
+.env
+.env.*
+__pycache__/
+wallpapers/*
+!wallpapers/.gitkeep
