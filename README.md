@@ -1,93 +1,45 @@
-# 🍀 Black Clover Hyprlock
+# Black Clover Hyprlock
 
+<p align="center">
+  <a href="README.md"><img src="https://img.shields.io/badge/Global-English-238636?style=for-the-badge" alt="English"></a>
+  <a href="README.fa.md"><img src="https://img.shields.io/badge/Language-%D9%81%D8%A7%D8%B1%D8%B3%DB%8C-555555?style=for-the-badge" alt="فارسی"></a>
+</p>
 
-![Lockscreen Preview](assets/preview.png)
-> My magic is never giving up.
+![Lockscreen](assets/preview.png)
 
-A minimal macOS-inspired lockscreen for Hyprland
-with Black Clover aesthetics.
+A minimal Black Clover lockscreen inspired by macOS.
 
-
-## ✨ Features
-
-- Minimal and clean interface
-- Large macOS-inspired clock
-- Transparent password input
-- Live battery percentage
-- Wi-Fi name and signal strength
-- Notification counter
-- EN/FA keyboard layout indicator
+- Clock, date and transparent password input
+- Battery, Wi-Fi and notification indicators
+- English / Persian keyboard layout
 - Static wallpaper without blur
-- Privacy-friendly notification display
-- Automatic configuration backup
 
-## 📦 Requirements
+## Requirements
 
-- Hyprland
-- Hyprlock
-- NetworkManager (nmcli)
-- SwayNotificationCenter (swaync-client)
-- Bash
+Hyprland, Hyprlock, Bash, NetworkManager and SwayNC.
 
-Developed on Fedora 44 with Hyprlock 0.9.7.
+## Installation
 
-## 🚀 Installation
+```sh
+git clone https://github.com/foxygrey/black-clover-hyprlock.git
+cd black-clover-hyprlock
+bash install.sh
+```
 
-Clone the repository:
+Existing configs are backed up.
+Review your authentication settings before running `hyprlock`.
 
-    git clone https://github.com/foxygrey/black-clover-hyprlock.git
+## Configuration
 
-    cd black-clover-hyprlock
+- Config: `~/.config/hypr/hyprlock.conf`
+- Scripts: `~/.config/hypr/scripts/`
+- Wallpaper: `~/.config/hypr/wallpapers/asta-lock.jpg`
 
-Place your wallpaper at wallpapers/asta-lock.jpg
-if it is not already included.
+Tested on Fedora 44, Hyprlock 0.9.7 and 1920x1080.
+Fingerprint authentication requires separate setup.
 
-Run the installer:
+## Related
 
-    bash install.sh
+[Fedora Hyprland Dotfiles](https://github.com/foxygrey/hyprland-dotfiles)
 
-Review your authentication configuration before testing:
-
-    hyprlock
-
-## ⚙️ Customization
-
-Configuration:
-
-    ~/.config/hypr/hyprlock.conf
-
-Scripts:
-
-    ~/.config/hypr/scripts/
-
-Wallpaper:
-
-    ~/.config/hypr/wallpapers/asta-lock.jpg
-
-The layout was designed for 1920x1080 displays.
-Other resolutions may require positioning adjustments.
-
-## 🔐 Authentication
-
-Machine-specific PAM and fingerprint configurations
-are not distributed with this theme.
-
-Configure fingerprint authentication separately
-according to your system requirements.
-
-## 🛡️ Privacy
-
-The notification indicator displays only the count,
-never notification contents.
-
-System information is collected locally.
-
-## 🎨 Credits
-
-Inspired by macOS lockscreen design and Black Clover.
-
-Black Clover artwork belongs to its respective rights holders.
-
----
-
-Made for the Hyprland community.
+Wallpaper rights belong to their respective owners.
