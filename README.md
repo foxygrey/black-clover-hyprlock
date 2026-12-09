@@ -1,5 +1,7 @@
 # 🍀 Black Clover Hyprlock
 
+
+![Lockscreen Preview](assets/preview.png)
 > My magic is never giving up.
 
 A minimal macOS-inspired lockscreen for Hyprland
