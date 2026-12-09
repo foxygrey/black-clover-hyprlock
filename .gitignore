@@ -6,3 +6,4 @@
 __pycache__/
 wallpapers/*
 !wallpapers/.gitkeep
+!wallpapers/asta-lock.jpg

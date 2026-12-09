@@ -1,68 +1,91 @@
 # 🍀 Black Clover Hyprlock
 
-A minimal macOS-inspired lockscreen for Hyprland,
-featuring Black Clover aesthetics.
+> My magic is never giving up.
 
-## Features
+A minimal macOS-inspired lockscreen for Hyprland
+with Black Clover aesthetics.
 
-- Minimal interface
-- Large clock and date
+
+## ✨ Features
+
+- Minimal and clean interface
+- Large macOS-inspired clock
 - Transparent password input
 - Live battery percentage
-- Wi-Fi status and signal strength
+- Wi-Fi name and signal strength
 - Notification counter
 - EN/FA keyboard layout indicator
-- No wallpaper blur
+- Static wallpaper without blur
+- Privacy-friendly notification display
+- Automatic configuration backup
 
-## Requirements
+## 📦 Requirements
 
 - Hyprland
 - Hyprlock
-- NetworkManager
-- SwayNotificationCenter
+- NetworkManager (nmcli)
+- SwayNotificationCenter (swaync-client)
 - Bash
 
-Tested with Fedora 44 and Hyprlock 0.9.7.
+Developed on Fedora 44 with Hyprlock 0.9.7.
 
-## Installation
+## 🚀 Installation
 
-Clone this repository:
+Clone the repository:
 
     git clone https://github.com/foxygrey/black-clover-hyprlock.git
+
     cd black-clover-hyprlock
 
-Back up your existing Hyprlock configuration:
+Place your wallpaper at wallpapers/asta-lock.jpg
+if it is not already included.
 
-    cp ~/.config/hypr/hyprlock.conf ~/.config/hypr/hyprlock.conf.bak
+Run the installer:
 
-Install the theme:
+    bash install.sh
 
-    mkdir -p ~/.config/hypr/{scripts,wallpapers}
-    cp hyprlock.conf ~/.config/hypr/
-    cp scripts/*.sh ~/.config/hypr/scripts/
-    chmod +x ~/.config/hypr/scripts/lock-*.sh
-
-Place your wallpaper at:
-
-    ~/.config/hypr/wallpapers/asta-lock.jpg
-
-Review your PAM and fingerprint configuration before locking.
-Authentication settings are machine-specific and are not included.
-
-## Test
+Review your authentication configuration before testing:
 
     hyprlock
 
-## Privacy
+## ⚙️ Customization
 
-The lockscreen displays only the notification count,
-not notification contents.
+Configuration:
 
-## Wallpaper
+    ~/.config/hypr/hyprlock.conf
+
+Scripts:
+
+    ~/.config/hypr/scripts/
+
+Wallpaper:
+
+    ~/.config/hypr/wallpapers/asta-lock.jpg
+
+The layout was designed for 1920x1080 displays.
+Other resolutions may require positioning adjustments.
+
+## 🔐 Authentication
+
+Machine-specific PAM and fingerprint configurations
+are not distributed with this theme.
+
+Configure fingerprint authentication separately
+according to your system requirements.
+
+## 🛡️ Privacy
+
+The notification indicator displays only the count,
+never notification contents.
+
+System information is collected locally.
+
+## 🎨 Credits
+
+Inspired by macOS lockscreen design and Black Clover.
 
 Black Clover artwork belongs to its respective rights holders.
-Supply your own wallpaper.
 
 ---
 
-"My magic is never giving up."
+Made for the Hyprland community.
